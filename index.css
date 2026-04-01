@@ -1,0 +1,16 @@
+.all{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 10px;
+    margin-left: 10%;
+}
+.one{
+    border: 2px solid green;
+    padding: 30px;
+}
+.yote{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
