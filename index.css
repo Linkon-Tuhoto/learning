@@ -1,16 +1,167 @@
-.all{
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    margin: 10px;
-    margin-left: 10%;
+
+.service{
+    text-align: center;
+    color: chartreuse;
+    padding-top: 40px;
+    padding-bottom: 0px;
 }
-.one{
-    border: 2px solid green;
-    padding: 30px;
+.services{
+    text-align: center;
+    color: chartreuse;
+    padding-bottom: 40px;
+    padding-top: 0px;
+    font-size: larger;
 }
-.yote{
+
+.together1{
+    padding: 20px;
+    padding-top: 0;
+    width: 400px;
+    padding-left: 0;
+ }
+ .together1 .eng{
+    text-align: center;
+    width: 170px;
+    margin-left: 250px;
+    margin-right: 15%;
+    padding-bottom: 20px;
+ }
+ .together1 .eng h3{
+    color: red;
+    font-size: large;
+ }
+ .together1 .eng p{
+    color: black;
+    font-size: small;  
+ }
+ .together1 .eng button{
+    color: red;
+    border: none;
+    background-color: transparent;
+    border-radius: 5px;
+ }
+.together1 .bat{
+    padding-top: 150px;
+    text-align: center;
+    width: 170px;
+    margin-left: 150px;
+    padding-right: 30%;
+}
+.together1 .bat h3{
+    color: red;
+    font-size: large;
+ }
+.together1 .bat p{
+    color: black;
+    font-size: small;
+}
+.together1 .bat button{
+    color: red;
+    border: none;
+    background-color: transparent;
+    border-radius: 5px;
+}
+
+.together{
+    padding: 20px;
+    padding-top: 0;
+    width: 400px;
+    padding-left: 5px;
+ }
+ .together .tir{
+    padding-bottom: 20px;
+    text-align: center;
+    width: 170px;
+    margin-right: 300px;
+    margin-left: 15%;
+ }
+ .together .tir h3{
+    color: red;
+    font-size: large;
+ }
+ .together .tir p{
+    color: black;
+    font-size: small;  
+ }
+ .together .tir button{
+    color: red;
+    border: none;
+    background-color: transparent;
+    border-radius: 5px;
+ }
+.together .ste{
+    text-align: center;
+    width: 170px;
+    margin-right: 200px;
+    padding-left: 30%;
+    padding-top: 150px;
+}
+.together .ste h3{
+    color: red;
+    font-size: large;
+ }
+.together .ste p{
+    color: black;
+    font-size: small;
+}
+.together .ste button{
+    color: red;
+    border: none;
+    background-color: transparent;
+    border-radius: 5px;
+}
+.gether{
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
+.wow{
+    margin-right: 25px;
+    margin-left: 25px;
+}
+.pamoja{
+    text-align: center;
+}
+.pamoja .bre{
+    text-align: center;
+    width: 170px;
+}
+.car{
+    padding-top: 0;  
+    align-items: center;
+}
+.car img{
+    width: 500px;
+    height: 450px;
+    border: none;
+    padding-bottom: 0;
+}
+.bre{
+    width: 170px;
+    padding-left: 33%;
+    padding-bottom: 20px;
+}
+.bre h3{
+    color: red;
+    font-size: large;
+}
+.bre p{
+    color: black;
+    font-size: small;  
+}
+.bre button{
+    color: red;
+    border: none;
+    background-color: transparent;
+    border-radius: 5px;
+}
+.car button{
+    color: white;
+    border: red;
+    background-color: red;
+    border-radius: 20px;
+    height: 40px;
+    width: 170px;
+    padding-top: 0;
+}
+
