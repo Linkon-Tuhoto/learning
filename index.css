@@ -165,3 +165,32 @@
     padding-top: 0;
 }
 
+
+body{
+    max-height: 20vh;
+    height: 100%;
+}
+.whole{
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+}
+.centered{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+img{
+    width: 800px;
+    height: 600px;
+    margin: 100px;
+}
+.bottomed{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.left-b{
+    padding-bottom: 70%;
+}
+
