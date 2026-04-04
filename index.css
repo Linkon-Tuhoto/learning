@@ -1,5 +1,5 @@
 
-.service{
+/*.service{
     text-align: center;
     color: chartreuse;
     padding-top: 40px;
@@ -163,8 +163,51 @@
     height: 40px;
     width: 170px;
     padding-top: 0;
+}*/
+
+
+
+.whole {
+    position: relative;
+    width: 90%;
+    margin: auto;
+    height: 500px;
 }
-
-
-
-
+.car{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.car img{
+    width: 300px;
+}
+.service{
+    position: absolute;
+    width: 200px;
+    text-align: center;
+}
+.service h3{
+    margin-bottom: 5px;
+}
+.left .top{
+    top: 30%;
+    left: 0;
+}
+.left .bottom{
+    bottom: 20%;
+    left: 0;
+}
+.right .top{
+    top: 30%;
+    right: 0;
+}
+.right .bottom{
+    bottom: 20%;
+    right: 0;
+}
+.centre .top{
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
