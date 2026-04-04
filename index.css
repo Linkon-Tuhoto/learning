@@ -168,46 +168,28 @@
 
 
 .whole {
-    position: relative;
-    width: 90%;
-    margin: auto;
-    height: 500px;
+   display: grid;
+   grid-template-columns: 1fr 2fr 1fr;
+   align-items: center;
+   width: 90%;
+   margin: 50px auto;
 }
-.car{
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
+.left, .right{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 300px;
 }
-.car img{
-    width: 300px;
-}
-.service{
-    position: absolute;
-    width: 200px;
+.centre{
     text-align: center;
 }
-.service h3{
-    margin-bottom: 5px;
+.centre img{
+    width: 300px;
+    margin-top: 20px;
 }
-.left .top{
-    top: 30%;
-    left: 0;
+.service, .service-top{
+    text-align: center;
 }
-.left .bottom{
-    bottom: 20%;
-    left: 0;
-}
-.right .top{
-    top: 30%;
-    right: 0;
-}
-.right .bottom{
-    bottom: 20%;
-    right: 0;
-}
-.centre .top{
+.service-top{
     top: 0;
-    left: 50%;
-    transform: translateX(-50%);
 }
