@@ -171,7 +171,7 @@
    display: grid;
    grid-template-columns: 1fr 2fr 1fr;
    align-items: center;
-   width: 90%;
+   width: 50%;
    margin: 50px auto;
 }
 .left, .right{
@@ -192,4 +192,19 @@
 }
 .service-top{
     top: 0;
+}
+h3{
+    color: red;
+    font-size: 20px;
+}
+p{
+    font-size: 16px;
+    color: #555;
+}
+a{
+    color: rgb(184, 53, 36);
+    text-decoration: none;
+    border: 1px solid rgb(193, 188, 188);
+    padding: 5px 10px;
+    border-radius: 5px;
 }
